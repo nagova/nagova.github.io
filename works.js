@@ -3,26 +3,35 @@
   Para agregar un trabajo, copia un bloque { ... } y cambia los campos.
   Los campos vacíos ("" o []) no se muestran.
 
-  project: shape-m | funmap | magma | panini | tampos | bio | optics | iteso
+  theme:   accessibility | magnetic | bio | photonics | environment
+  project: etiqueta corta del proyecto (TAMP-OS, FunMaP, ...) o "" si no aplica
+  thumb:   ruta a una imagen cuadrada en img/ o el nombre de un símbolo:
+           sym:hair | sym:antenna | sym:water | sym:cells
   status:  published | review | preprint | thesis
   links:   [{ label: "DOI", url: "https://..." }, ...]
 */
 
-window.PROJECTS = {
-  "shape-m": { name: "SHAPE-M", color: "#8E3AA0" },
-  funmap:    { name: "FunMaP",  color: "#E68B40" },
-  magma:     { name: "MagMa",   color: "#C2361A" },
-  panini:    { name: "PANINI",  color: "#7062C5" },
-  tampos:    { name: "TAMP-OS", color: "#684984" },
-  bio:       { name: { es: "Biomateriales", en: "Biomaterials" }, color: "#CC6030" },
-  optics:    { name: { es: "Óptica", en: "Optics" }, color: "#8A847A" },
-  iteso:     { name: { es: "Nanotecnología ambiental", en: "Environmental nanotechnology" }, color: "#4F8A6E" }
+/* Foto y figura del encabezado. Deja "" para no mostrarlas. */
+window.PROFILE = {
+  photo: "img/natalia.jpg",
+  photoAlt: { es: "Natalia González Vázquez", en: "Natalia González Vázquez" },
+  janus: "img/janus.jpg",          /* figura sola si no hay foto */
+  janusBadge: "img/janus_badge.jpg", /* círculo en la esquina cuando sí hay foto */
+  janusAlt: { es: "Partícula Janus con los colores de la bandera de México", en: "Janus particle in the colors of the Mexican flag" }
+};
+
+window.THEMES = {
+  accessibility: { name: { es: "Accesibilidad", en: "Accessibility" }, color: "#7062C5" },
+  magnetic:      { name: { es: "Materiales magnéticos", en: "Magnetic materials" }, color: "#E68B40" },
+  bio:           { name: { es: "Biomateriales", en: "Biomaterials" }, color: "#B5358C" },
+  photonics:     { name: { es: "Fotónica", en: "Photonics" }, color: "#C9A227" },
+  environment:   { name: { es: "Nanotecnología ambiental", en: "Environmental nanotechnology" }, color: "#4F8A6E" }
 };
 
 /* Trabajos publicados, en revisión y tesis */
 window.WORKS = [
   {
-    project: "tampos",
+    theme: "accessibility", project: "TAMP-OS", thumb: "img/tampos.jpg",
     status: "published",
     title: "TAMP-OS: An Open-Source Workflow for Tactile 3D-Printable Lithographs",
     venue: "Integrative and Comparative Biology",
@@ -37,7 +46,7 @@ window.WORKS = [
     ]
   },
   {
-    project: "bio",
+    theme: "bio", project: "", thumb: "sym:hair",
     status: "preprint",
     title: "Hair is a functionally graded composite, not a uniform fiber",
     venue: "arXiv:2607.22023",
@@ -46,12 +55,10 @@ window.WORKS = [
       es: "El pelo corporal y los bigotes del gato doméstico cambian de estructura a lo largo de su longitud: una pared externa de queratina en capas, gránulos de unos 250 nm en la corteza y canales longitudinales de gránulos que se correlacionan con las propiedades mecánicas locales. El pelo se comporta como un compuesto con gradientes funcionales, no como una fibra uniforme.",
       en: "Domestic cat body hairs and whiskers change in structure along their length: a layered keratin outer wall, ~250 nm granules in the cortex and longitudinal granule channels that correlate with local mechanical properties. Hair behaves as a functionally graded composite rather than a uniform fiber."
     },
-    links: [
-      { label: "arXiv", url: "https://arxiv.org/abs/2607.22023" }
-    ]
+    links: [ { label: "arXiv", url: "https://arxiv.org/abs/2607.22023" } ]
   },
   {
-    project: "funmap",
+    theme: "magnetic", project: "FunMaP", thumb: "img/funmap.jpg",
     status: "preprint",
     title: "Decoupling size from magnetism: a length-scale boundary for curvature control in micrometer FePt Janus particles",
     venue: "arXiv:2605.12283",
@@ -63,7 +70,7 @@ window.WORKS = [
     links: [ { label: "arXiv", url: "https://arxiv.org/abs/2605.12283" } ]
   },
   {
-    project: "optics",
+    theme: "photonics", project: "", thumb: "sym:antenna",
     status: "published",
     title: "Particle swarm optimization of nanoantenna-based infrared detectors",
     venue: "Optics Express 26(22)",
@@ -75,7 +82,7 @@ window.WORKS = [
     links: [ { label: "DOI", url: "https://doi.org/10.1364/OE.26.028484" } ]
   },
   {
-    project: "iteso",
+    theme: "environment", project: "", thumb: "sym:water",
     status: "thesis",
     title: "Implementación de un filtro de semilla de Moringa oleifera y adsorbentes metálicos nanoestructurados para la remoción de arsénico del agua",
     venue: "ITESO",
@@ -87,7 +94,7 @@ window.WORKS = [
     links: [ { label: { es: "Repositorio ITESO", en: "ITESO repository" }, url: "https://rei.iteso.mx/handle/11117/8023" } ]
   },
   {
-    project: "iteso",
+    theme: "environment", project: "", thumb: "sym:cells",
     status: "thesis",
     title: "Estandarización de técnicas para la selección de células del sistema inmune de Eisenia fetida",
     venue: "ITESO",
@@ -103,7 +110,7 @@ window.WORKS = [
 /* Proyectos en desarrollo */
 window.DEVELOPING = [
   {
-    project: "shape-m",
+    theme: "magnetic", project: "SHAPE-M", thumb: "img/shapem.jpg",
     lead: true,
     title: { es: "Fase, forma y tiempo en el magnetismo a nanoescala",
              en: "Phase, shape and time in nanoscale magnetism" },
@@ -111,10 +118,10 @@ window.DEVELOPING = [
       es: "Cómo la curvatura determina la competencia entre el ordenamiento químico (A1 → L1₀) y el dewetting durante el recocido de películas de FePt, y cómo esa competencia define sus propiedades magnéticas. Incluye Ni como sistema de control y una extensión hacia la escala submicrométrica.",
       en: "How curvature governs the competition between chemical ordering (A1 → L1₀) and dewetting during the annealing of FePt films, and how that competition sets their magnetic properties. Includes Ni as a control system and an extension to the submicrometer scale."
     },
-    parts: ["funmap", "panini"]
+    parts: ["FunMaP", "PANINI"]
   },
   {
-    project: "panini",
+    theme: "magnetic", project: "PANINI", thumb: "img/panini.jpg",
     title: { es: "Simulación micromagnética y experimento en geometrías curvas",
              en: "Micromagnetic simulation and experiment on curved geometries" },
     text: {
@@ -123,7 +130,7 @@ window.DEVELOPING = [
     }
   },
   {
-    project: "magma",
+    theme: "magnetic", project: "MagMa", thumb: "img/magma.jpg",
     title: { es: "Volumen y forma de Wulff de cristales a partir de imágenes SEM",
              en: "Crystal volume and Wulff shape from SEM images" },
     text: {
@@ -132,24 +139,38 @@ window.DEVELOPING = [
     }
   },
   {
-    project: "bio",
+    theme: "bio", project: "", thumb: "img/rictal.jpg",
     title: { es: "Cerdas rictales: gradientes de rigidez para el tacto y la ecolocación",
              en: "Rictal bristles: stiffness gradients for touch and echolocation" },
     text: {
-      es: "Gradientes de rigidez opuestos en las cerdas rictales de aves, estudiados con micro-CT, caracterización mecánica y simulación por elementos finitos.",
-      en: "Opposing stiffness gradients in avian rictal bristles, studied through micro-CT, mechanical characterization and finite-element simulation."
+      es: "Gradientes de rigidez opuestos en las cerdas rictales del guácharo y del cuervo, estudiados con micro-CT, caracterización mecánica y simulación por elementos finitos.",
+      en: "Opposing stiffness gradients in the rictal bristles of oilbirds and crows, studied through micro-CT, mechanical characterization and finite-element simulation."
     }
   }
 ];
 
-/* Charlas y pósters próximos */
+/* Charlas y pósters. Se ordenan solas en próximas y pasadas según la fecha.
+   date: "AAAA-MM-DD" o "AAAA-MM" si no sabes el día */
 window.TALKS = [
-  { date: "2027-01-05", kind: { es: "Charla", en: "Talk" }, project: "bio",
+  { date: "2027-01-05", kind: { es: "Charla", en: "Talk" }, theme: "bio",
     title: "Opposing stiffness gradients tune rictal bristles for touch and echolocation",
     where: "SICB 2027 · Pittsburgh" },
-  { date: "2027-01-06", kind: { es: "Póster", en: "Poster" }, project: "tampos",
+  { date: "2027-01-06", kind: { es: "Póster", en: "Poster" }, theme: "accessibility",
     title: "TAMP-OS: an open-source workflow for tactile 3D-printable lithographs",
-    where: "SICB 2027 · Pittsburgh" }
+    where: "SICB 2027 · Pittsburgh" },
+  { date: "2026-05", kind: { es: "Póster", en: "Poster" }, theme: "magnetic",
+    title: { es: "FunMaP: partículas Janus de FePt sobre esferas de SiO₂", en: "FunMaP: FePt Janus particles on SiO₂ spheres" },
+    where: "E-MRS Spring Meeting 2026 · Strasbourg" }
+];
+
+/* Colaboradores. tags: claves de THEMES y/o nombres de proyecto */
+window.COLLABORATORS = [
+  { name: "Andrew K. Schulz", where: { es: "Departamento de Inteligencia Háptica, MPI-IS", en: "Haptic Intelligence Department, MPI-IS" },
+    tags: ["bio", "magnetic", "accessibility"] },
+  { name: "Gunther Richter", where: { es: "CSF Materials, MPI-IS", en: "Materials CSF, MPI-IS" },
+    tags: ["bio", "magnetic", "accessibility"] },
+  { name: "Robert Faulkner", where: { es: "CSF Robotics, MPI-IS", en: "Robotics CSF, MPI-IS" },
+    tags: ["TAMP-OS"] }
 ];
 
 /* Divulgación: un solo párrafo */
@@ -158,10 +179,11 @@ window.OUTREACH = {
   en: "I do materials science outreach for non-specialist audiences, especially high-school and university students. I develop interactive animations and visual materials that explain nanoscale fabrication and characterization techniques, give talks and workshops, and contribute to visits and programs that bring students closer to research."
 };
 
+/* icon: scholar | orcid | github | linkedin | institute */
 window.LINKS = [
-  { name: "Google Scholar", handle: { es: "publicaciones", en: "publications" }, url: "https://scholar.google.com/citations?user=GEeZ_gwAAAAJ&hl=es" },
-  { name: "ORCID", handle: "0009-0001-7689-1896", url: "https://orcid.org/0009-0001-7689-1896" },
-  { name: "GitHub", handle: "@nagova", url: "https://github.com/nagova/" },
-  { name: "LinkedIn", handle: "/in/nagova", url: "https://www.linkedin.com/in/nagova/" },
-  { name: "CSF Materials", handle: "is.mpg.de/materials", url: "https://is.mpg.de/materials" }
+  { name: "Google Scholar", icon: "scholar", url: "https://scholar.google.com/citations?user=GEeZ_gwAAAAJ&hl=es" },
+  { name: "ORCID", icon: "orcid", url: "https://orcid.org/0009-0001-7689-1896" },
+  { name: "GitHub", icon: "github", url: "https://github.com/nagova/" },
+  { name: "LinkedIn", icon: "linkedin", url: "https://www.linkedin.com/in/nagova/" },
+  { name: "CSF Materials", icon: "institute", url: "https://is.mpg.de/materials" }
 ];
