@@ -84,7 +84,8 @@ window.WORKS = [
   {
     theme: "environment", project: "", thumb: "sym:water",
     status: "thesis",
-    title: "Implementación de un filtro de semilla de Moringa oleifera y adsorbentes metálicos nanoestructurados para la remoción de arsénico del agua",
+    title: { es: "Implementación de un filtro de semilla de Moringa oleifera y adsorbentes metálicos nanoestructurados para la remoción de arsénico del agua",
+             en: "Implementation of a Moringa oleifera seed filter and nanostructured metallic adsorbents for arsenic removal from water" },
     venue: "ITESO",
     year: "2019",
     abstract: {
@@ -96,7 +97,8 @@ window.WORKS = [
   {
     theme: "environment", project: "", thumb: "sym:cells",
     status: "thesis",
-    title: "Estandarización de técnicas para la selección de células del sistema inmune de Eisenia fetida",
+    title: { es: "Estandarización de técnicas para la selección de células del sistema inmune de Eisenia fetida",
+             en: "Standardization of techniques for selecting immune system cells of Eisenia fetida" },
     venue: "ITESO",
     year: "2019",
     abstract: {
