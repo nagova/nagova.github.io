@@ -160,8 +160,8 @@ window.TALKS = [
   { date: "2027-01-06", kind: { es: "Póster", en: "Poster" }, theme: "accessibility",
     title: "TAMP-OS: an open-source workflow for tactile 3D-printable lithographs",
     where: "SICB 2027 · Pittsburgh" },
-  { date: "2026-05", kind: { es: "Póster", en: "Poster" }, theme: "magnetic",
-    title: { es: "FunMaP: partículas Janus de FePt sobre esferas de SiO₂", en: "FunMaP: FePt Janus particles on SiO₂ spheres" },
+  { date: "2026-05-27", kind: { es: "Póster", en: "Poster" }, theme: "magnetic",
+    title: "Curvature and particle size provides magnetic trade-offs with de-wetting for FePt based Janus particles",
     where: "E-MRS Spring Meeting 2026 · Strasbourg" }
 ];
 
