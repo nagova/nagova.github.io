@@ -112,17 +112,6 @@ window.WORKS = [
 /* Proyectos en desarrollo */
 window.DEVELOPING = [
   {
-    theme: "magnetic", project: "SHAPE-M", thumb: "img/shapem.jpg",
-    lead: true,
-    title: { es: "Forma y magnetismo a pequeña escala",
-             en: "Shape and magnetism at small scales" },
-    text: {
-      es: "Cómo la geometría y el procesamiento influyen en las propiedades magnéticas de películas delgadas sobre superficies curvas.",
-      en: "How geometry and processing shape the magnetic properties of thin films on curved surfaces."
-    },
-    parts: ["FunMaP", "PANINI"]
-  },
-  {
     theme: "magnetic", project: "PANINI", thumb: "img/panini.jpg",
     title: { es: "Magnetismo en geometrías curvas",
              en: "Magnetism on curved geometries" },
@@ -148,6 +137,16 @@ window.DEVELOPING = [
       es: "Relación entre estructura y comportamiento mecánico en las cerdas rictales de las aves, con micro-CT, caracterización mecánica y simulación.",
       en: "How structure relates to mechanical behavior in avian rictal bristles, using micro-CT, mechanical characterization and simulation."
     }
+  },
+  {
+    theme: "magnetic", project: "SHAPE-M", thumb: "img/shapem.jpg",
+    title: { es: "Forma y magnetismo a pequeña escala",
+             en: "Shape and magnetism at small scales" },
+    text: {
+      es: "Cómo la geometría y el procesamiento influyen en las propiedades magnéticas de películas delgadas sobre superficies curvas.",
+      en: "How geometry and processing shape the magnetic properties of thin films on curved surfaces."
+    },
+    parts: ["FunMaP", "PANINI"]
   }
 ];
 
