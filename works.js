@@ -114,39 +114,39 @@ window.DEVELOPING = [
   {
     theme: "magnetic", project: "SHAPE-M", thumb: "img/shapem.jpg",
     lead: true,
-    title: { es: "Fase, forma y tiempo en el magnetismo a nanoescala",
-             en: "Phase, shape and time in nanoscale magnetism" },
+    title: { es: "Forma y magnetismo a pequeña escala",
+             en: "Shape and magnetism at small scales" },
     text: {
-      es: "Cómo la curvatura determina la competencia entre el ordenamiento químico (A1 → L1₀) y el dewetting durante el recocido de películas de FePt, y cómo esa competencia define sus propiedades magnéticas. Incluye Ni como sistema de control y una extensión hacia la escala submicrométrica.",
-      en: "How curvature governs the competition between chemical ordering (A1 → L1₀) and dewetting during the annealing of FePt films, and how that competition sets their magnetic properties. Includes Ni as a control system and an extension to the submicrometer scale."
+      es: "Cómo la geometría y el procesamiento influyen en las propiedades magnéticas de películas delgadas sobre superficies curvas.",
+      en: "How geometry and processing shape the magnetic properties of thin films on curved surfaces."
     },
     parts: ["FunMaP", "PANINI"]
   },
   {
     theme: "magnetic", project: "PANINI", thumb: "img/panini.jpg",
-    title: { es: "Simulación micromagnética y experimento en geometrías curvas",
-             en: "Micromagnetic simulation and experiment on curved geometries" },
+    title: { es: "Magnetismo en geometrías curvas",
+             en: "Magnetism on curved geometries" },
     text: {
-      es: "Simulación micromagnética basada en Ubermag/OOMMF, con interfaz gráfica, registro de materiales y estimador de malla, acompañada de experimentos y caracterización de capas sobre esferas, alambres y películas onduladas.",
-      en: "Micromagnetic simulation built on Ubermag/OOMMF, with a graphical interface, a material registry and a mesh estimator, paired with experiments and characterization of caps on spheres, wires and wavy films."
+      es: "Simulación micromagnética combinada con experimentos y caracterización de películas magnéticas sobre superficies curvas.",
+      en: "Micromagnetic simulation combined with experiments and characterization of magnetic films on curved surfaces."
     }
   },
   {
     theme: "magnetic", project: "MagMa", thumb: "img/magma.jpg",
-    title: { es: "Volumen y forma de Wulff de cristales a partir de imágenes SEM",
-             en: "Crystal volume and Wulff shape from SEM images" },
+    title: { es: "Información 3D a partir de microscopía electrónica",
+             en: "3D information from electron microscopy" },
     text: {
-      es: "Flujo de análisis que parte de imágenes SEM para calcular el volumen de cada cristal y compararlo con su forma de Wulff.",
-      en: "An analysis workflow that starts from SEM images to compute each crystal's volume and compare it with its Wulff shape."
+      es: "Herramientas de análisis de imágenes para describir la forma tridimensional de cristales a partir de microscopía electrónica.",
+      en: "Image-analysis tools to describe the three-dimensional shape of crystals from electron microscopy."
     }
   },
   {
     theme: "bio", project: "", thumb: "img/rictal.jpg",
-    title: { es: "Cerdas rictales: gradientes de rigidez para el tacto y la ecolocación",
-             en: "Rictal bristles: stiffness gradients for touch and echolocation" },
+    title: { es: "Cerdas rictales en aves",
+             en: "Rictal bristles in birds" },
     text: {
-      es: "Gradientes de rigidez opuestos en las cerdas rictales del guácharo y del cuervo, estudiados con micro-CT, caracterización mecánica y simulación por elementos finitos.",
-      en: "Opposing stiffness gradients in the rictal bristles of oilbirds and crows, studied through micro-CT, mechanical characterization and finite-element simulation."
+      es: "Relación entre estructura y comportamiento mecánico en las cerdas rictales de las aves, con micro-CT, caracterización mecánica y simulación.",
+      en: "How structure relates to mechanical behavior in avian rictal bristles, using micro-CT, mechanical characterization and simulation."
     }
   }
 ];
