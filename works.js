@@ -170,7 +170,7 @@ window.COLLABORATORS = [
   { name: "Gunther Richter", where: { es: "CSF Materials, MPI-IS", en: "Materials CSF, MPI-IS" },
     tags: ["bio", "magnetic", "accessibility"] },
   { name: "Robert Faulkner", where: { es: "CSF Robotics, MPI-IS", en: "Robotics CSF, MPI-IS" },
-    tags: ["TAMP-OS"] }
+    tags: ["accessibility", "TAMP-OS"] }
 ];
 
 /* Divulgación: un solo párrafo */
